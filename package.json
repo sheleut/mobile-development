@@ -11,5 +11,8 @@
     "start:javascript-loesung": "npm start --prefix Lösungen/JavaScript",
     "start:ui-loesung": "npm start --prefix Lösungen/UI-Komponenten",
     "start:styling-loesung": "npm start --prefix Lösungen/Styling"
+  },
+  "dependencies": {
+    "expo": "^58.0.25"
   }
 }
