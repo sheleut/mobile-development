@@ -34,5 +34,8 @@
     "start:fotos-loesung": "npm start --prefix Lösungen/Fotos",
     "start:persistenz-loesung": "npm start --prefix Lösungen/Persistenz",
     "start:navigation-loesung": "npm start --prefix Lösungen/Navigation"
+  },
+  "dependencies": {
+    "expo": "^58.1.4"
   }
 }
