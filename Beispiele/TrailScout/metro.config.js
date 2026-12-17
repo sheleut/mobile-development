@@ -13,7 +13,7 @@ config.server.enhanceMiddleware = (metroMiddleware) => {
   return (req, res, next) => {
     const url = req.url ?? '';
     const pathname = url.split('?')[0];
-    if (pathname !== '/tours') {
+    if (pathname !== '/tours' && !pathname.startsWith('/photos')) {
       return metroMiddleware(req, res, next);
     }
 

@@ -8,7 +8,9 @@
   },
   "dependencies": {
     "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
     "express": "^4.21.2",
-    "mobile-development": "file:../../.."
+    "mobile-development": "file:../../..",
+    "mongodb": "^6.22.0"
   }
 }
